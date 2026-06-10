@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Camel Meat Recipes</title>
+    <style>
+        :root {
+            --camel: #c4956a;
+            --spice: #8b4513;
+            --cream: #faf3e0;
+            --dark: #2c1810;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background: var(--cream);
+            color: var(--dark);
+            line-height: 1.7;
+        }
+        header {
+            background: linear-gradient(135deg, #5c3a1e, var(--camel), #8b6914);
+            color: white;
+            text-align: center;
+            padding: 4rem 1rem;
+            position: relative;
+            overflow: hidden;
+        }
+        header::before {
+            content: '🐪';
+            position: absolute;
+            font-size: 8rem;
+            opacity: 0.15;
+            right: 5%;
+            bottom: -10%;
+            transform: rotate(10deg);
+        }
+        header h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        header p {
+            font-size: 1.2rem;
+            margin-top: 1rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        nav {
+            background: var(--dark);
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: var(--cream);
+            text-decoration: none;
+            margin: 0 1.5rem;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover { color: var(--camel); }
+        .container { max-width: 900px; margin: 0 auto; padding: 2rem 1rem; }
+        .intro {
+            text-align: center;
+            padding: 2rem 0 3rem;
+            border-bottom: 2px dashed var(--camel);
+            margin-bottom: 3rem;
+        }
+        .intro h2 { font-size: 1.8rem; margin-bottom: 1rem; color: var(--spice); }
+        .recipe-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            margin-bottom: 3rem;
+            overflow: hidden;
+            transition: transform 0.2s;
+        }
+        .recipe-card:hover { transform: translateY(-3px); }
+        .recipe-header {
+            background: linear-gradient(135deg, var(--spice), var(--camel));
+            color: white;
+            padding: 1.5rem 2rem;
+        }
+        .recipe-header h2 { font-size: 1.6rem; }
+        .recipe-header .meta {
+            display: flex;
+            gap: 2rem;
+            margin-top: 0.5rem;
+            font-size: 0.85rem;
+            opacity: 0.9;
+        }
+        .recipe-body { padding: 2rem; }
+        .recipe-body h3 {
+            color: var(--spice);
+            margin: 1.5rem 0 0.5rem 0;
+            font-size: 1.1rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 0.3rem;
+        }
+        .recipe-body h3:first-child { margin-top: 0; }
+        .recipe-body ul, .recipe-body ol {
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .recipe-body li { margin-bottom: 0.4rem; }
+        .tip-box {
+            background: #fff8e1;
+            border-left: 4px solid var(--camel);
+            padding: 1rem 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .tip-box strong { color: var(--spice); }
+        footer {
+            background: var(--dark);
+            color: rgba(255,255,255,0.7);
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.85rem;
+        }
+        @media (max-width: 600px) {
+            header h1 { font-size: 2rem; }
+            nav a { margin: 0 0.8rem; font-size: 0.85rem; }
+            .recipe-header .meta { flex-wrap: wrap; gap: 0.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🐪 Camel Meat Recipes</h1>
+    <p>Exotic, lean, and surprisingly versatile — the best recipes from around the world</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#recipe1">Spiced Koftas</a>
+    <a href="#recipe2">Yogurt Marinade</a>
+    <a href="#recipe3">Camel BBQ</a>
+    <a href="#recipe4">Camel Shawarma</a>
+</nav>
+
+<div class="container">
+
+    <section class="intro" id="about">
+        <h2>Why Camel Meat?</h2>
+        <p>Camel meat is incredibly similar to beef — if you tasted it without knowing, you probably wouldn't notice the difference. It's much leaner than beef, high in protein, and has a slightly sweet, rich flavor. Popular across the Middle East, North Africa, and Australia, camel meat is surprisingly affordable and cooks beautifully when prepared right.</p>
+        <div class="tip-box">
+            <strong>Pro tip:</strong> Because camel is so lean, it can be tough if overcooked. Marinate well and don't overcook — treat it like a lean cut of beef.
+        </div>
+    </section>
+
+    <!-- Recipe 1 -->
+    <div class="recipe-card" id="recipe1">
+        <div class="recipe-header">
+            <h2>🥩 Spiced Camel Meat Koftas with Yogurt & Mint Sauce</h2>
+            <div class="meta">
+                <span>⏱ 30 min prep + 1 hr chill</span>
+                <span>🔥 Grilling</span>
+                <span>👨‍🍳 Serves 4</span>
+            </div>
+        </div>
+        <div class="recipe-body">
+            <h3>Ingredients</h3>
+            <ul>
+                <li>500g camel mince</li>
+                <li>1 small onion, finely grated</li>
+                <li>2 cloves garlic, crushed</li>
+                <li>1 tsp ground cumin</li>
+                <li>1 tsp ground coriander</li>
+                <li>1 tsp smoked paprika</li>
+                <li>½ tsp ground cinnamon</li>
+                <li>½ tsp cayenne pepper (optional)</li>
+                <li>¼ cup fresh parsley, chopped</li>
+                <li>¼ cup fresh mint, chopped</li>
+                <li>1 egg, beaten</li>
+                <li>Salt and pepper to taste</li>
+            </ul>
+
+            <h3>For the Yogurt Mint Sauce</h3>
+            <ul>
+                <li>1 cup Greek yogurt</li>
+                <li>2 tbsp fresh mint, finely chopped</li>
+                <li>1 tbsp lemon juice</li>
+                <li>1 clove garlic, minced</li>
+                <li>Salt to taste</li>
+            </ul>
+
+            <h3>Instructions</h3>
+            <ol>
+                <li>In a large bowl, combine camel mince, grated onion, garlic, spices, herbs, and beaten egg. Season with salt and pepper.</li>
+                <li>Mix thoroughly and refrigerate for at least 1 hour to let flavors meld.</li>
+                <li>Shape the mixture into elongated kofta shapes on skewers (if using wooden skewers, soak in water for 30 min first).</li>
+                <li>Grill over medium-high heat for 4-5 minutes per side, until cooked through and nicely charred.</li>
+                <li>Meanwhile, make the sauce: mix yogurt, mint, lemon juice, garlic, and salt in a small bowl.</li>
+                <li>Serve koftas on warm flatbread with the yogurt mint sauce, fresh salad, and pickled turnips.</li>
+            </ol>
+
+            <div class="tip-box">
+                <strong>Tip:</strong> The yogurt marinade helps tenderize the lean camel meat — don't skip the chilling step! Add a drizzle of tahini for extra richness.
+            </div>
+        </div>
+    </div>
+
+    <!-- Recipe 2 -->
+    <div class="recipe-card" id="recipe2">
+        <div class="recipe-header">
+            <h2>🔥 Camel in Mint & Yogurt Marinade</h2>
+            <div class="meta">
+                <span>⏱ 2 hr + overnight marinating</span>
+                <span>🔥 Pan-seared</span>
+                <span>👨‍🍳 Serves 4</span>
+            </div>
+        </div>
+        <div class="recipe-body">
+            <h3>Ingredients</h3>
+            <ul>
+                <li>600g camel steak or boneless roast, cut into strips</li>
+                <li>1 cup natural yogurt</li>
+                <li>1 tbsp cumin seeds</li>
+                <li>1 tbsp caraway seeds</li>
+                <li>1 cup fresh mint leaves, packed</li>
+                <li>2 tbsp olive oil</li>
+                <li>2 cloves garlic, crushed</li>
+                <li>1 tbsp lemon juice</li>
+                <li>Salt and black pepper</li>
+            </ul>
+
+            <h3>Instructions</h3>
+            <ol>
+                <li><strong>Make the spice blend:</strong> Toast cumin seeds and caraway seeds in a dry pan over medium heat for 2 minutes until fragrant. Grind in a mortar or spice grinder.</li>
+                <li><strong>Marinate:</strong> Mix yogurt, ground spice blend, mint leaves, olive oil, garlic, and lemon juice. Coat the camel strips thoroughly. Cover and refrigerate overnight (minimum 4 hours).</li>
+                <li><strong>Cook:</strong> Heat a cast-iron pan over high heat. Sear the camel strips for 2-3 minutes per side — do not overcrowd the pan.</li>
+                <li><strong>Rest:</strong> Let the meat rest for 5 minutes before slicing against the grain.</li>
+                <li><strong>Serve:</strong> Garnish with fresh mint and a squeeze of lemon. Pairs beautifully with herbed couscous or a simple fattoush salad.</li>
+            </ol>
+
+            <div class="tip-box">
+                <strong>Tip:</strong> The lactic acid in yogurt is a natural tenderizer — perfect for the lean camel meat. Serve with roasted vegetables tossed in za'atar.
+            </div>
+        </div>
+    </div>
+
+    <!-- Recipe 3 -->
+    <div class="recipe-card" id="recipe3">
+        <div class="recipe-header">
+            <h2>🥩 Camel BBQ with Harissa Glaze</h2>
+            <div class="meta">
+                <span>⏱ 20 min prep + 4 hr marinating</span>
+                <span>🔥 BBQ / Grill</span>
+                <span>👨‍🍳 Serves 6</span>
+            </div>
+        </div>
+        <div class="recipe-body">
+            <h3>Ingredients</h3>
+            <ul>
+                <li>1 kg camel meat (shoulder or leg), cut into chunks</li>
+                <li>3 tbsp harissa paste</li>
+                <li>3 tbsp olive oil</li>
+                <li>2 tbsp lemon juice</li>
+                <li>4 cloves garlic, crushed</li>
+                <li>1 tsp ground cumin</li>
+                <li>1 tsp smoked paprika</li>
+                <li>1 red onion, sliced into rings</li>
+                <li>Salt and pepper to taste</li>
+            </ul>
+
+            <h3>Instructions</h3>
+            <ol>
+                <li>Combine harissa, olive oil, lemon juice, garlic, cumin, and paprika to make the marinade.</li>
+                <li>Coat camel chunks thoroughly, cover, and refrigerate for at least 4 hours.</li>
+                <li>Thread meat onto skewers, alternating with red onion slices.</li>
+                <li>Grill over medium-high heat for 4-5 minutes per side until charred but still juicy inside.</li>
+                <li>Serve on warm pita with grilled peppers, fresh herbs, and a dollop of labneh or hummus.</li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- Recipe 4 -->
+    <div class="recipe-card" id="recipe4">
+        <div class="recipe-header">
+            <h2>🌯 Authentic Camel Shawarma</h2>
+            <div class="meta">
+                <span>⏱ 15 min prep + 2 hr marinating</span>
+                <span>🔥 Pan / Griddle</span>
+                <span>👨‍🍳 Serves 4</span>
+            </div>
+        </div>
+        <div class="recipe-body">
+            <h3>Ingredients</h3>
+            <ul>
+                <li>500g camel meat, thinly sliced</li>
+                <li>3 tbsp plain yogurt</li>
+                <li>2 tbsp lemon juice</li>
+                <li>2 tbsp white vinegar</li>
+                <li>1 tsp ground cardamom</li>
+                <li>1 tsp allspice</li>
+                <li>½ tsp turmeric</li>
+                <li>½ tsp cinnamon</li>
+                <li>4 cloves garlic, crushed</li>
+                <li>Pita or lavash bread</li>
+                <li>Toum (garlic sauce), pickles, tomatoes for serving</li>
+            </ul>
+
+            <h3>Instructions</h3>
+            <ol>
+                <li>Whisk together yogurt, lemon juice, vinegar, all spices, and garlic to create the shawarma marinade.</li>
+                <li>Coat the sliced camel meat in the marinade. Refrigerate for at least 2 hours.</li>
+                <li>Heat a large skillet or griddle over high heat. Cook the meat in batches for 3-4 minutes until browned and cooked through.</li>
+                <li>Warm the bread and assemble: spread toum, layer the camel meat, add pickles and chopped tomatoes.</li>
+                <li>Roll tightly and serve immediately with extra sauce on the side.</li>
+            </ol>
+
+            <div class="tip-box">
+                <strong>Pro tip from Dubai:</strong> For the most authentic experience, serve with pickled turnips (pink ones!) and a side of lentil soup.
+            </div>
+        </div>
+    </div>
+
+    <section style="background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 4px 20px rgba(0,0,0,0.08); margin-top: 2rem;">
+        <h3 style="color: var(--spice); margin-bottom: 1rem;">📦 Where to Buy Camel Meat</h3>
+        <ul>
+            <li><strong>Middle Eastern grocers</strong> — most cities have halal butchers carrying camel</li>
+            <li><strong>Online:</strong> <a href="https://summerlandcamels.com.au" style="color: var(--spice);">Summer Land Camels</a> (Australia, ships domestically)</li>
+            <li><strong>Farm-direct</strong> — some camel dairy farms sell meat seasonally</li>
+            <li><strong>Cost:</strong> Typically cheaper than beef in camel-farming regions, comparable to premium beef elsewhere</li>
+        </ul>
+    </section>
+
+</div>
+
+<footer>
+    <p>🐪 Built for Patrick — The Ultimate Camel Meat Recipe Collection</p>
+    <p style="margin-top: 0.5rem;">Recipes curated from around the world. Happy cooking!</p>
+</footer>
+
+</body>
+</html>
